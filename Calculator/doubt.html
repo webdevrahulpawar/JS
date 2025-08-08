@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="container">
+      <form action="" id="form_field">
+        <h1>Calculater</h1>
+        <input type="text" name="window" id="window" />
+        <div class="input_box">
+          <input onclick="window.value += '1'" type="button" value="1" />
+          <input onclick="window.value += '2'" type="button" value="2" />
+          <input onclick="window.value += '3'" type="button" value="3" />
+          <input onclick="window.value += '+'" type="button" value="+" />
+        </div>
+        <div class="input_box">
+          <input onclick="window.value += '4'" type="button" value="4" />
+          <input onclick="window.value += '5'" type="button" value="5" />
+          <input onclick="window.value += '6'" type="button" value="6" />
+          <input onclick="window.value += '-'" type="button" value="-" />
+        </div>
+        <div class="input_box">
+          <input onclick="window.value += '7'" type="button" value="7" />
+          <input onclick="window.value += '8'" type="button" value="8" />
+          <input onclick="window.value += '9'" type="button" value="9" />
+          <input onclick="window.value += '/'" type="button" value="/" />
+        </div>
+        <div class="input_box">
+          <input onclick="window.value += '0'" type="button" value="0" />
+          <input onclick="window.value += '*'" type="button" value="*" />
+          <input
+            onclick="window.value=eval(window.value)"
+            type="button"
+            value="="
+          />
+          <input onclick="window.value += '%'" type="button" value="%" />
+        </div>
+        <div class="input-box clearbox">
+          <input
+            onclick="window.value = ''"
+            type="button"
+            value="clear"
+            id="clear"
+          />
+        </div>
+      </form>
+    </div>
+
+    <script src="main.js">
+      //   const arr = [10, 20, 30, 40, 50, 60, 70];
+      //   let slice = arr.slice(2, 6);
+      //   let splice = arr.splice(1, 2, 12, 13);
+      //   console.log(slice);
+      //   console.log(splice);
+      //   console.log(arr);
+    </script>
+  </body>
+</html>

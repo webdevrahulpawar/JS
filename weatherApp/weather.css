@@ -1,0 +1,44 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #56ccf2, #2f80ed);
+  color: white;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+.weather-app {
+  margin-top: 50px;
+}
+
+input {
+  padding: 10px;
+  width: 200px;
+  border: none;
+  border-radius: 5px;
+  outline: none;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  background: #ff9800;
+  color: white;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e68900;
+}
+
+.result {
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+.weather-icon {
+  width: 80px;
+  height: 80px;
+}

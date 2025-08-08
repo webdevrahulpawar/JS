@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>functionWithReturn</title>
+  </head>
+  <body>
+    <script>
+      let cp, sp;
+
+      function profitPercentage(profit) {
+        // console.log(profit)
+        // console.log(cp);
+        let profitPercentage = (parseInt(profit) * 100) / cp;
+        return profitPercentage;
+      }
+      function profit(min, max) {
+        cp = min;
+        sp = max;
+        let profit = sp - cp;
+        return profit;
+      }
+      let Profit = profit(600, 950);
+      //   console.log(Profit)
+      let percentage = profitPercentage(Profit);
+      console.log(parseInt(percentage));
+    </script>
+    <!-- ex:- cp = 100 and sp = 150 so,profit 50 now profit percentange will be profit * 100 / cp -->
+  </body>
+</html>

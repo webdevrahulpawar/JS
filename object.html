@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Object</title>
+  </head>
+  <body>
+    <script>
+      let obj = {
+        firstname: " vikas",
+        lastname: "jain",
+        age: 25,
+        email: "jainvikas@gmail.com",
+      };
+
+      // document.write(obj);
+      // document.write(obj.age);
+
+      for (var a in obj) {
+        //document.write(obj[a])
+
+        document.write(a + " : " + obj[a] + "<br><br>");
+      }
+    </script>
+    <!-- <script>
+      let a = {
+        fname: "vikas",
+        lname: "jain",
+        age: 23,
+        email: "jainvikas@gmail.com",
+
+        favMovies: ["dhoom", "sholay", "Hum"], //object array
+
+        //ek or object ke andar object  //
+        living: {
+          city: "Gwalior",
+          country: "India",
+        },
+
+        salary: function () {
+          //function
+          return 25000;
+        },
+
+        fullname: function () {
+          return this.fname.concat(" " + this.lname);
+        },
+      }; //end object//
+
+      // document.write(a.fname + "<br/>");
+      document.write(a.fullname()+" <br> ");
+      // For converting the Object into the String.
+      document.write(JSON.stringify(a));
+
+      console.log(a);
+      // document.write(JSON.stringify(a));
+      //document.write(a.fname,"<br>");
+      //document.write(a.fullname())
+
+      // console.log(a);
+    </script> -->
+    <!-- <script>
+      // var student = [
+      //   { name: "Ram", age: 15 },
+      //   { name: "karan", age: 13 },
+      //   { name: "rahul", age: 14 },
+      //   { name: "abc", age: 14 },
+      //   { name: "abc", age: 14 },
+
+      //   { name: "abc", age: 14 },
+      //   { name: "abc", age: 14 },
+      // ];
+      // document.write(student)
+      // console.log(student);
+
+      //   for (var a = 0; a <br student.length; a++) {
+      //     document.write(student[a].name + " " + student[a].age + "<br>");
+      //   }
+
+      // student.forEach(function (item) {
+      //   document.write(item + "<br><br>");
+      //   console.log(item);
+      //   document.write(item.name + " " + item.age + "<br>");
+      // });
+    
+
+    </script> -->
+  </body>
+</html>

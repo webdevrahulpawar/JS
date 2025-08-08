@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let student = [
+        { name: "Ram", age: 15 },
+        { name: "karan", age: 13 },
+        { name: "rahul", age: 14 },
+        { name: "abc", age: 14 },
+        { name: "Ram", age: 15 },
+        { name: "karan", age: 13 },
+        { name: "rahul", age: 14 },
+        { name: "abc", age: 14 },
+      ];
+      //   document.write(student[0].age)
+      // console.log(student);
+
+      //   for (var a = 0; a < student.length; a++) {
+      //     document.write("Name:-"+student[a].name + " " +"Age:-"+student[a].age + "<br>");
+      //   }
+      student.forEach((element) => {
+        document.write(element.name + " " + element.age+"<br>");
+      });
+    </script>
+  </body>
+</html>
